@@ -1,5 +1,13 @@
 # Interactive Explainable Ranking
 
+
+https://github.com/user-attachments/assets/8628e324-4f59-4f44-80b2-b9116d38210d
+Please watch video first
+
+
+
+
+
 [**Link to CHI 2026 Paper**](https://doi.org/10.1145/3772318.3790810)
 
 
