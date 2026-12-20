@@ -1,0 +1,9 @@
+user,dataset,platform,order,weight_tech,weight_experience,weight_performance
+user1,1,interactive,"john,maria,jamal,javinder,keisha,jasmine",0.1,0.65,1
+user2,1,interactive,"john,maria,javinder,jamal,keisha,jasmine",0.25,1,1
+user3,1,excel,"john,maria,jasmine,jamal,javinder,keisha",0.6,0.9,0.7
+user4,1,excel,"maria,john,javinder,jamal,jasmine,keisha",0.65,0.4,1
+user1,2,excel,"anastasia,sam,jotroop,michael,mira,latasha",0.7,0.4,0.6
+user2,2,excel,"anastasia,sam,jotroop,michael,mira,latasha",1,0.77,1
+user3,2,interactive,"anastasia,sam,jotroop,michael,mira,latasha",0.55,0.93,0.6
+user4,2,interactive,"sam,michael,anastasia,latasha,mira,jotroop",0.03,0.85,1
